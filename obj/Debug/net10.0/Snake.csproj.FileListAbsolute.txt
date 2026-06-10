@@ -1,0 +1,14 @@
+C:\Users\User\CSProjeckts\TTHK\Snake\bin\Debug\net10.0\Snake.exe
+C:\Users\User\CSProjeckts\TTHK\Snake\bin\Debug\net10.0\Snake.deps.json
+C:\Users\User\CSProjeckts\TTHK\Snake\bin\Debug\net10.0\Snake.runtimeconfig.json
+C:\Users\User\CSProjeckts\TTHK\Snake\bin\Debug\net10.0\Snake.dll
+C:\Users\User\CSProjeckts\TTHK\Snake\bin\Debug\net10.0\Snake.pdb
+C:\Users\User\CSProjeckts\TTHK\Snake\obj\Debug\net10.0\Snake.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\CSProjeckts\TTHK\Snake\obj\Debug\net10.0\Snake.AssemblyInfoInputs.cache
+C:\Users\User\CSProjeckts\TTHK\Snake\obj\Debug\net10.0\Snake.AssemblyInfo.cs
+C:\Users\User\CSProjeckts\TTHK\Snake\obj\Debug\net10.0\Snake.csproj.CoreCompileInputs.cache
+C:\Users\User\CSProjeckts\TTHK\Snake\obj\Debug\net10.0\Snake.dll
+C:\Users\User\CSProjeckts\TTHK\Snake\obj\Debug\net10.0\refint\Snake.dll
+C:\Users\User\CSProjeckts\TTHK\Snake\obj\Debug\net10.0\Snake.pdb
+C:\Users\User\CSProjeckts\TTHK\Snake\obj\Debug\net10.0\Snake.genruntimeconfig.cache
+C:\Users\User\CSProjeckts\TTHK\Snake\obj\Debug\net10.0\ref\Snake.dll
